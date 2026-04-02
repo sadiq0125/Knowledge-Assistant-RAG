@@ -1,0 +1,12 @@
+streamlit
+langchain==0.1.16
+langchain-community
+langchain-openai
+langchain-text-splitters
+faiss-cpu
+sentence-transformers
+python-dotenv
+pypdf
+openai
+tiktoken
+torch
